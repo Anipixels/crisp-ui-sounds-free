@@ -67,10 +67,17 @@ sounds are in the free download on itch.io.
 
 ## Full pack
 
-**[Crisp UI on itch.io](https://anipixels.itch.io/crisp-ui)** has **242 sounds** - these 20 and 222 more, as WAV and OGG: Buttons (56), Toggles (28),
-Feedback (33), Notifications (24), Menus (20), Rewards (22), Pickups (25), Shop (10) and Text (24). That means several variations
-of each click, hover and pickup (so you can pick one at random), matched pairs such as pop-up open / close, drawer open / close and
-undo / redo, and star, combo and countdown sounds tuned to climb in order.
+**[Crisp UI on itch.io](https://anipixels.itch.io/crisp-ui)** ($4.99) has **583 interface sound effects** across 9 categories plus **4 matched style sets** (Soft Glass, Wooden Tap, Crisp Digital, Retro Pixel) and 11 dialogue voice blips. Ships native **48 kHz / 24-bit WAV studio masters**, 44.1/16 WAV, OGG Vorbis, `sounds.csv`, an offline searchable `CATALOG.html` browser, a Godot 4 `CrispUI` sound bank, and a starter `Unity/CrispSoundBank.cs` C# script.
+
+Or save with bundles: get all 10 Crisp SFX packs in the [Crisp Complete SFX Bundle](https://itch.io/s/229392/crisp-complete-sfx-bundle) ($12.99, normally $56.90) or all 24 packs in the [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle) ($17.99, normally $145.76).
+
+## Free browser tools & Godot 4 guides
+
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/) — search and play 206 free SFX samplers in browser
+- [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/) — test semitone shifts, random pitch jitter and copy Godot 4 / Unity code
+- [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
+- [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
 
 ## Godot version
 
