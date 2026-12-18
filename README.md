@@ -78,6 +78,7 @@ Or save with bundles: get all 10 Crisp SFX packs in the [Crisp Complete SFX Bund
 - [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
 - [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
 - [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
+- [Anipixels Starter Vault (Free)](https://anipixels.itch.io/anipixels-starter-vault) — 179 free SFX, UI, VFX & icon assets + offline browser ([catalog](https://anipixels.github.io/))
 
 ## Godot version
 
